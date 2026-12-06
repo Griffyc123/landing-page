@@ -1,0 +1,1 @@
+This is the Landing Page assignment from the Flexbox section of The Odin Project. I will be making a landing dashboard for the Accountabilibuddies.
