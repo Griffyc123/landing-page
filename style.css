@@ -1,0 +1,93 @@
+body{
+    display: flex;
+    flex-direction: column;
+    height: 200dvh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(63, 63, 63);
+}
+
+li{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+button{
+    background-color: #0000ff;
+    color:azure;
+    border: none;
+    border-radius: 3px;
+    outline: 0;
+    font: inherit;
+}
+
+.header{
+    background-color: red;
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+
+
+}
+
+.header-links{
+    display: flex;
+    gap: 16px;
+}
+
+.body{
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+}
+
+#intro{
+    background-color: #cfcf69;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#intro-img{
+    height: 150px;
+    width: 400px;
+    border-radius: 16px;
+    border: solid #0000ff;
+}
+
+#about-us{
+    background-color: #b9b90d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#about-us-content{
+    display: flex;
+    justify-content: center;
+}
+.about-us-node{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-us-img{
+    height: 100px;
+    width: 100px;
+    border-radius: 8px;
+    border: solid #0000ff;
+}
+
+
+.footer{
+    background-color: blue;
+}
