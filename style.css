@@ -1,8 +1,9 @@
 body{
     display: flex;
     flex-direction: column;
-    height: 200dvh;
+    align-items: space-between;
     font-family: 'Courier New', Courier, monospace;
+    min-height: 100dvh;
 }
 
 a{
@@ -33,7 +34,7 @@ button{
     align-items: center;
     justify-content: space-between;
     padding: 16px;
-
+    height: 68px;
 
 }
 
@@ -46,6 +47,7 @@ button{
     background-color: yellow;
     display: flex;
     flex-direction: column;
+    flex: auto;
 }
 
 #intro{
@@ -89,5 +91,11 @@ button{
 
 
 .footer{
+    display: flex;
+    font-weight: 500;
+    color: aliceblue;
     background-color: blue;
+    height: 64px;
+    justify-content: center;
+    align-items: center;
 }
